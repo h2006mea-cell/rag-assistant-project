@@ -1,0 +1,24 @@
+question,retrieved_source,answer
+What is topic modeling?,NLPLec03TopicModelling.txt,"Topic modeling is an NLP technique used to discover the main topics or themes in a collection of documents. It automatically discovers what a group of documents is mainly about, unlike Sentiment Analysis, which asks about the emotional tone of a text."
+What is Bag of Words?,NLPLec03BOW$Tf-Idf.txt,"Bag of Words is a simple technique used in Natural Language Processing (NLP) to convert text into numerical data that machine learning models can understand. It represents a text by counting how many times each word appears, and it is called a ""Bag"" of Words because the model mainly cares about which words appear and how often, not their order. [1]"
+What is sentiment analysis?,NLPLec02SentimentAnalysis.txt,Sentiment Analysis is the process of analyzing text to determine the emotional opinion expressed in it.
+What is POS tagging?,NLPLec02POS$NER.txt,"POS tagging is the process of assigning a grammatical category to each word in a sentence, as stated in [2]. It identifies the grammatical role of a word, such as noun, verb, adjective, etc. [2]"
+What is named entity recognition?,NLPLec02POS$NER.txt,"Named Entity Recognition (NER) is an NLP technique used to identify and classify important entities in a text, such as people, locations, organizations, and dates. It determines what a word or phrase represents, rather than just treating it as a word. NER is useful in various applications, including information extraction, search engines, news analysis, question answering, document processing, customer support, financial analysis, healthcare text processing, and resume analysis.
+
+I do not know the answer to your specific question ""What is named entity recognition?"" as it is not present in the provided context."
+What are some applications of deep learning in NLP?,ApplicationsWithDeeplearning.txt,"According to the context, some applications of deep learning in NLP are:
+
+1. Automatic Feature Learning [1]
+2. Business intelligence [3]
+3. Document analysis [3]
+4. Recommendation systems [3]
+5. Natural Language Processing (NLP) [2]
+6. Sentiment analysis (implied, but not explicitly stated)
+
+These applications are mentioned in the context as examples of the power of deep learning in NLP.
+
+Note that the context does not provide a comprehensive list of all applications of deep learning in NLP, but rather highlights some examples."
+What is the difference between stemming and lemmatization?,NlpLec01ITI(1).txt,"The difference between stemming and lemmatization is that stemming removes word endings or suffixes to reduce words to their base form, which may produce an invalid word (as noted in [1] and [2]), whereas lemmatization finds the meaningful base form while preserving the word's meaning (as explained in [3])."
+What is TF-IDF?,NLPLec03BOW$Tf-Idf.txt,"TF-IDF is an NLP technique that converts text into numerical values that machine learning models can understand. It gives a higher score to words that are more informative, such as ""amazing"" in the example, and a lower score to words that are less informative, such as ""this"" in the same example. [2]"
+How do you build a text classifier?,NLPLec03BOW$Tf-Idf.txt,"I don't know. The context provides information on various NLP techniques and models, but it does not explicitly explain how to build a text classifier. However, it does mention that a Deep Learning model can learn patterns from labeled training data for topic classification, and that pre-trained Transformer Models can be used for sentiment analysis, which is a type of text classification."
+Who won the World Cup in 2018?,NLPLec02SentimentAnalysis.txt,I don't know. The context doesn't mention anything about the World Cup or sports.

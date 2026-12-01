@@ -1,0 +1,1 @@
+{"chunk_size": 500, "overlap": 100, "embedding_model": "all-MiniLM-L6-v2", "llm": "llama3.2:3b", "collection": "nlp_notes"}
