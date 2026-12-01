@@ -1,7 +1,8 @@
+import os
 import requests
 import streamlit as st
 
-API_URL = 'http://localhost:8000/ask'
+API_URL = os.getenv('API_URL', 'http://localhost:8000') + '/ask'
 
 st.title('NLP Notes Assistant')
 st.write('Ask a question about the NLP lecture notes.')
