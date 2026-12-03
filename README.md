@@ -73,3 +73,7 @@ The notebook tests 10 questions, including one out-of-scope question. Results ar
 ## Screenshot
 
 ![App screenshot](Screenshot%202026-12-03%20120742.png)
+
+## Demo Video
+
+[Watch the walkthrough](https://drive.google.com/file/d/1nCKtdzAio7EkVtacRNN8vgzy2UDe1E52/view?usp=drivesdk)
