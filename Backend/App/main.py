@@ -8,7 +8,7 @@ from sentence_transformers import SentenceTransformer
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORE_PATH = os.path.join(BASE_DIR, 'Data', 'vectorstore_export')
 OLLAMA_URL = 'http://localhost:11434/api/generate'
-LLM_NAME = 'llama3.2:3b'
+LLM_NAME = 'llama3.2:1b'
 
 app = FastAPI(title='NLP Notes RAG Assistant')
 
