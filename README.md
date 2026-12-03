@@ -5,7 +5,7 @@ A RAG (Retrieval-Augmented Generation) web app that answers questions about NLP 
 ## How it works
 1. The lecture notebooks are converted to text and split into chunks (500 characters, 100 overlap).
 2. Each chunk is embedded with `all-MiniLM-L6-v2` and stored in a Chroma vector database.
-3. For each question, the top 4 chunks are retrieved and sent to a local Ollama LLM (`llama3.2:3b`) with instructions to answer only from the context and cite the sources.
+3. For each question, the top 4 chunks are retrieved and sent to a local Ollama LLM (`llama3.2:1b`) with instructions to answer only from the context and cite the sources.
 4. A FastAPI backend serves the pipeline and a Streamlit frontend shows the answer with its sources.
 
 ## Project structure
@@ -25,7 +25,7 @@ rag-assistant-project/
 ## Setup
 1. Install Ollama and pull the model:
 ```
-ollama pull llama3.2:3b
+ollama pull llama3.2:1b
 ```
 2. Create a virtual environment and install the backend requirements:
 ```
@@ -69,3 +69,7 @@ Chroma collection `nlp_notes`:
 
 ## Evaluation
 The notebook tests 10 questions, including one out-of-scope question. Results are in `notebooks/evaluation_results.csv`. The assistant answers with "I don't know" when the answer is not in the notes.
+
+## Screenshot
+
+![App screenshot](Screenshot%202026-12-03%20120742.png)
