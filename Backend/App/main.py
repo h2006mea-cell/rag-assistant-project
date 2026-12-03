@@ -27,7 +27,13 @@ def root():
     return {'status': 'ok'}
 
 
+@app.get('/health')
+def health():
+    return {'status': 'ok'}
+
+
 @app.post('/ask')
+@app.post('/query')
 def ask(body: Question):
     q_emb = embedder.encode([body.question]).tolist()
     res = collection.query(query_embeddings=q_emb, n_results=body.k)
